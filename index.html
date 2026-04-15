@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hi-Deneme | Kurumsal Deneme Portalı</title>
+    <style>
+        /* Genel Tasarım: Bembeyaz ve Modern */
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; background-color: #ffffff; color: #1a1a1a; overflow-x: hidden; }
+        
+        /* BEYAZ ŞERİT ÜZERİNE KIRMIZI KAYAN YAZI */
+        .marquee-box { background: #ffffff; border-bottom: 1px solid #f0f0f0; padding: 12px 0; overflow: hidden; position: relative; }
+        .marquee-content { color: #ff0000; /* KIRMIZI YAZI */ font-weight: 800; font-size: 17px; white-space: nowrap; display: inline-block; animation: marquee-anim 18s linear infinite; text-transform: uppercase; }
+
+        @keyframes marquee-anim { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+
+        /* Başlık Bölümü */
+        .header { text-align: center; padding: 80px 20px; }
+        .header h1 { font-size: 55px; font-weight: 900; margin: 0; letter-spacing: -2px; color: #000; }
+        .header p { font-size: 18px; color: #777; margin-top: 5px; font-weight: 400; }
+
+        /* Orta Panel */
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; text-align: center; }
+        .main-card { background: #ffffff; border: 1px solid #eeeeee; padding: 40px; border-radius: 20px; box-shadow: 0 5px 25px rgba(0,0,0,0.03); text-align: left; margin-top: 20px; }
+        .main-card h2 { color: #0052cc; margin-top: 0; font-size: 28px; }
+        .main-card p { line-height: 1.8; color: #555; font-size: 17px; }
+
+        /* Telegram Butonu */
+        .btn-telegram { display: inline-block; background: #229ED9; color: white; text-decoration: none; padding: 18px 50px; border-radius: 12px; font-size: 19px; font-weight: bold; margin-top: 30px; transition: 0.3s; box-shadow: 0 10px 20px rgba(34, 158, 217, 0.2); }
+        .btn-telegram:hover { background: #1c82b3; transform: translateY(-3px); box-shadow: 0 15px 30px rgba(34, 158, 217, 0.4); }
+
+        .footer { margin-top: 100px; padding: 40px; font-size: 13px; color: #ccc; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <!-- İstediğin Beyaz Üst Şerit ve Kırmızı Kayan Yazı -->
+    <div class="marquee-box">
+        <div class="marquee-content">
+            LGS HAZIRLIK SÜRECİNDE YENİ NESİL ASİSTANINIZ Hİ-DENEME YAYINDA! • KURUMSAL DENEME ARŞİVİ GÜNCELLENİYOR... • DESTEK OLMAK İÇİN TELEGRAM'DAN DOSYA GÖNDEREBİLİRSİNİZ. • BAŞARIYA BİRLİKTE YÜRÜYELİM!
+        </div>
+    </div>
+
+    <div class="header">
+        <h1>Hİ-DENEME</h1>
+        <p>LGS Hazırlık Sürecinde Yeni Nesil Asistanın.</p>
+    </div>
+
+    <div class="container">
+        <div class="main-card">
+            <h2>Kurumsal Deneme Portalı</h2>
+            <p>Hieda arşiv geleneğini modern tasarımla buluşturuyoruz. Gereksiz detaylardan arınmış, sadece başarıya odaklı minimalist bir deneyim.</p>
+            <p><b>Deneme Paylaşımı:</b> Elindeki denemeleri veya güncel dokümanları paylaşarak topluluğa destek olabilirsin. Hemen aşağıdan bize ulaş!</p>
+            
+            <div style="text-align: center;">
+                <a href="https://t.me" target="_blank" class="btn-telegram">✈️ Telegram'dan Dosya Gönder</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Hi-Deneme Arşiv • Eğitimde Yeni Standart
+    </div>
+
+</body>
+</html>
